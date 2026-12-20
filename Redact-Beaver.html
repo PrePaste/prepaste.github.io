@@ -121,15 +121,10 @@
     .anx,
     .btn,
     .cursor,
-    .ripple,
     .bar,
     .chip,
     .chk,
-    .chkring,
     .happy,
-    .dash0,
-    .dash1,
-    .dash2,
     .dash3 {
       will-change: transform, opacity
     }
@@ -138,12 +133,6 @@
     .bang,
     .btn,
     .chk,
-    .chkring,
-    .ripple,
-    .dash0,
-    .dash1,
-    .dash2,
-    .dash3,
     .card {
       transform-box: fill-box;
       transform-origin: 50% 50%
@@ -167,32 +156,14 @@
     }
 
     .browA {
-      transform-origin: 50% 50%;
-      animation: worry 1.8s ease-in-out infinite
+      transform-origin: 50% 50%
     }
 
-    .browR {
-      animation-delay: .3s
+.dropA {
+      transform-origin: 50% 0
     }
 
-    .dropA {
-      transform-origin: 50% 0;
-      animation: drip 2.4s ease-in infinite
-    }
-
-    .drop1 {
-      animation-delay: .6s
-    }
-
-    .drop2 {
-      animation-delay: 1.2s
-    }
-
-    .drop3 {
-      animation-delay: 1.8s
-    }
-
-    @keyframes look {
+@keyframes look {
 
       0%,
       18% {
@@ -233,41 +204,7 @@
       }
     }
 
-    @keyframes worry {
-
-      0%,
-      100% {
-        transform: translateY(0) rotate(0)
-      }
-
-      50% {
-        transform: translateY(-5px) rotate(-2deg)
-      }
-    }
-
-    @keyframes drip {
-      0% {
-        opacity: 0;
-        transform: translateY(-6px) scale(.8)
-      }
-
-      15% {
-        opacity: 1;
-        transform: translateY(0) scale(1)
-      }
-
-      70% {
-        opacity: 1;
-        transform: translateY(14px)
-      }
-
-      100% {
-        opacity: 0;
-        transform: translateY(26px)
-      }
-    }
-
-    .eyeH {
+.eyeH {
       fill: none;
       stroke: var(--text-color);
       stroke-width: 14;
@@ -318,159 +255,71 @@
       }
     }
 
-    .twk {
-      animation: twk 2.8s ease-in-out infinite
-    }
-
-    .tw1 {
-      animation-delay: .5s
-    }
-
-    .tw2 {
-      animation-delay: 1.1s
-    }
-
-    .tw3 {
-      animation-delay: 1.7s
-    }
-
-    @keyframes twk {
-
-      0%,
-      100% {
-        opacity: 1
-      }
-
-      50% {
-        opacity: .55
-      }
-    }
-
-    .ring {
-      transform-box: fill-box;
-      transform-origin: 50% 50%;
-      animation: ringp 1.7s ease-out infinite
-    }
-
-    @keyframes ringp {
-      0% {
-        opacity: .55;
-        transform: scale(1)
-      }
-
-      100% {
-        opacity: 0;
-        transform: scale(1.07, 1.28)
-      }
-    }
-
-    .bangp {
-      transform-box: fill-box;
-      transform-origin: 50% 50%;
-      animation: bp 1.2s ease-in-out infinite
-    }
-
-    @keyframes bp {
-
-      0%,
-      100% {
-        transform: scale(1)
-      }
-
-      50% {
-        transform: scale(1.14)
-      }
-    }
-
-    .scene {
-      animation: k_scene 16.0s linear infinite;
+.scene {
+      animation: k_scene 12s linear infinite;
     }
 
     .card {
-      animation: k_card 16.0s linear infinite;
+      animation: k_card 12s linear infinite;
     }
 
     .pill {
-      animation: k_pill 16.0s linear infinite;
+      animation: k_pill 12s linear infinite;
     }
 
     .cover {
-      animation: k_cover 16.0s linear infinite;
+      animation: k_cover 12s linear infinite;
     }
 
     .hl {
-      animation: k_hl 16.0s linear infinite;
+      animation: k_hl 12s linear infinite;
     }
 
     .keytxt {
-      animation: k_keytxt 16.0s linear infinite;
+      animation: k_keytxt 12s linear infinite;
     }
 
     .bang {
-      animation: k_bang 16.0s linear infinite;
+      animation: k_bang 12s linear infinite;
     }
 
     .drops {
-      animation: k_drops 16.0s linear infinite;
+      animation: k_drops 12s linear infinite;
     }
 
     .anx {
-      animation: k_anx 16.0s linear infinite;
+      animation: k_anx 12s linear infinite;
     }
 
     .btn {
-      animation: k_btn 16.0s linear infinite;
+      animation: k_btn 12s linear infinite;
+    }
+
+    .lbl {
+      animation: k_lbl 12s linear infinite;
     }
 
     .cursor {
-      animation: k_cursor 16.0s linear infinite;
+      animation: k_cursor 12s linear infinite;
     }
 
-    .ripple {
-      animation: k_ripple 16.0s linear infinite;
-    }
-
-    .bar {
-      animation: k_bar 16.0s linear infinite;
+.bar {
+      animation: k_bar 12s linear infinite;
     }
 
     .chip {
-      animation: k_chip 16.0s linear infinite;
+      animation: k_chip 12s linear infinite;
     }
 
     .chk {
-      animation: k_chk 16.0s linear infinite;
+      animation: k_chk 12s linear infinite;
     }
 
-    .chkring {
-      animation: k_chkring 16.0s linear infinite;
+.happy {
+      animation: k_happy 12s linear infinite;
     }
 
-    .happy {
-      animation: k_happy 16.0s linear infinite;
-    }
-
-    .hop {
-      animation: k_hop 16.0s linear infinite;
-    }
-
-    .dash0 {
-      animation: k_dash0 16.0s linear infinite;
-    }
-
-    .dash1 {
-      animation: k_dash1 16.0s linear infinite;
-    }
-
-    .dash2 {
-      animation: k_dash2 16.0s linear infinite;
-    }
-
-    .dash3 {
-      animation: k_dash3 16.0s linear infinite;
-    }
-
-    @keyframes k_scene {
+@keyframes k_scene {
       0.0% {
         opacity: 0;
       }
@@ -758,6 +607,40 @@
       }
     }
 
+    @keyframes k_lbl {
+      0.0% {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+
+      33.75% {
+        opacity: 0;
+        transform: translateY(16px);
+        animation-timing-function: cubic-bezier(.22, 1, .36, 1);
+      }
+
+      38.125% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      56.25% {
+        opacity: 1;
+        transform: translateY(0);
+        animation-timing-function: cubic-bezier(.65, 0, .35, 1);
+      }
+
+      59.375% {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+
+      100.0% {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+    }
+
     @keyframes k_cursor {
       0.0% {
         opacity: 0;
@@ -815,36 +698,7 @@
       }
     }
 
-    @keyframes k_ripple {
-      0.0% {
-        opacity: 0;
-        transform: scale(.2);
-      }
-
-      50.5% {
-        opacity: 0;
-        transform: scale(.2);
-        animation-timing-function: cubic-bezier(.22, 1, .36, 1);
-      }
-
-      50.625% {
-        opacity: .38;
-        transform: scale(.2);
-        animation-timing-function: cubic-bezier(.22, 1, .36, 1);
-      }
-
-      55.312% {
-        opacity: 0;
-        transform: scale(1.5);
-      }
-
-      100.0% {
-        opacity: 0;
-        transform: scale(1.5);
-      }
-    }
-
-    @keyframes k_bar {
+@keyframes k_bar {
       0.0% {
         opacity: 0;
         transform: translateX(0) scaleX(0);
@@ -929,36 +783,7 @@
       }
     }
 
-    @keyframes k_chkring {
-      0.0% {
-        opacity: 0;
-        transform: scale(1);
-      }
-
-      59.062% {
-        opacity: 0;
-        transform: scale(1);
-        animation-timing-function: cubic-bezier(.22, 1, .36, 1);
-      }
-
-      59.375% {
-        opacity: .45;
-        transform: scale(1);
-        animation-timing-function: cubic-bezier(.22, 1, .36, 1);
-      }
-
-      64.375% {
-        opacity: 0;
-        transform: scale(2.4);
-      }
-
-      100.0% {
-        opacity: 0;
-        transform: scale(2.4);
-      }
-    }
-
-    @keyframes k_happy {
+@keyframes k_happy {
       0.0% {
         opacity: 0;
       }
@@ -977,128 +802,7 @@
       }
     }
 
-    @keyframes k_hop {
-      0.0% {
-        transform: none;
-      }
-
-      57.812% {
-        transform: none;
-        animation-timing-function: cubic-bezier(.2, .7, .3, 1);
-      }
-
-      59.688% {
-        transform: translateY(-30px);
-        animation-timing-function: cubic-bezier(.5, 0, .8, .5);
-      }
-
-      61.375% {
-        transform: translateY(0) scale(1.015, .985);
-        animation-timing-function: cubic-bezier(.22, 1, .36, 1);
-      }
-
-      63.125% {
-        transform: none;
-      }
-
-      100.0% {
-        transform: none;
-      }
-    }
-
-    @keyframes k_dash0 {
-      0.0% {
-        opacity: 0;
-        transform: translateX(var(--sx)) scale(.5);
-      }
-
-      61.25% {
-        opacity: 0;
-        transform: translateX(var(--sx)) scale(.5);
-        animation-timing-function: cubic-bezier(.34, 1.56, .64, 1);
-      }
-
-      64.375% {
-        opacity: 1;
-        transform: translateX(0) scale(1);
-      }
-
-      100.0% {
-        opacity: 1;
-        transform: translateX(0) scale(1);
-      }
-    }
-
-    @keyframes k_dash1 {
-      0.0% {
-        opacity: 0;
-        transform: translateX(var(--sx)) scale(.5);
-      }
-
-      61.875% {
-        opacity: 0;
-        transform: translateX(var(--sx)) scale(.5);
-        animation-timing-function: cubic-bezier(.34, 1.56, .64, 1);
-      }
-
-      65.0% {
-        opacity: 1;
-        transform: translateX(0) scale(1);
-      }
-
-      100.0% {
-        opacity: 1;
-        transform: translateX(0) scale(1);
-      }
-    }
-
-    @keyframes k_dash2 {
-      0.0% {
-        opacity: 0;
-        transform: translateX(var(--sx)) scale(.5);
-      }
-
-      62.5% {
-        opacity: 0;
-        transform: translateX(var(--sx)) scale(.5);
-        animation-timing-function: cubic-bezier(.34, 1.56, .64, 1);
-      }
-
-      65.625% {
-        opacity: 1;
-        transform: translateX(0) scale(1);
-      }
-
-      100.0% {
-        opacity: 1;
-        transform: translateX(0) scale(1);
-      }
-    }
-
-    @keyframes k_dash3 {
-      0.0% {
-        opacity: 0;
-        transform: translateX(var(--sx)) scale(.5);
-      }
-
-      63.125% {
-        opacity: 0;
-        transform: translateX(var(--sx)) scale(.5);
-        animation-timing-function: cubic-bezier(.34, 1.56, .64, 1);
-      }
-
-      66.25% {
-        opacity: 1;
-        transform: translateX(0) scale(1);
-      }
-
-      100.0% {
-        opacity: 1;
-        transform: translateX(0) scale(1);
-      }
-    }
-
-    @media (prefers-reduced-motion:reduce) {
+@media (prefers-reduced-motion:reduce) {
       * {
         animation: none !important
       }
@@ -1117,12 +821,11 @@
       .drops,
       .anx,
       .btn,
+      .lbl,
       .cursor,
-      .ripple,
       .bar,
       .hl,
-      .keytxt,
-      .ring {
+      .keytxt {
         opacity: 0
       }
 
@@ -1137,18 +840,6 @@
       }
 
       .chk {
-        transform: none
-      }
-
-      .chkring {
-        opacity: 0
-      }
-
-      .dash0,
-      .dash1,
-      .dash2,
-      .dash3 {
-        opacity: 1;
         transform: none
       }
     }
@@ -1182,7 +873,7 @@
             <rect x="544" y="107" width="19" height="23" rx="4" />
             <path d="M549 107 v-2.5 a2.5 2.5 0 0 1 2.5 -2.5 h1 a2.5 2.5 0 0 1 2.5 2.5 v2.5" />
           </g>
-          <text class="ui" x="578" y="126" font-size="22" font-weight="500" fill="#76767b">Pasted from clipboard</text>
+          <text class="ui" x="578" y="126" font-size="22" font-weight="500" fill="#76767b">From clipboard</text>
         </g>
 
         <rect x="64" y="158" width="772" height="108" rx="20" fill="var(--surface-bg)" />
@@ -1190,11 +881,7 @@
 
         <!-- exposed key -->
         <rect class="hl" x="254" y="186" width="508" height="52" rx="12" fill="#fdebe8" />
-        <g class="hl">
-          <rect class="ring" x="254" y="186" width="508" height="52" rx="12" fill="none" stroke="#e8736a"
-            stroke-width="3" />
-        </g>
-        <text class="mono keytxt" x="268" y="223" font-size="32" fill="#c2443a">sk-ant-api03-Zq7mK2vDx9Kd</text>
+<text class="mono keytxt" x="268" y="223" font-size="32" fill="#c2443a">sk-ant-api03-Zq7mK2vDx9Kd</text>
         <rect class="cover" x="248" y="182" width="520" height="60" fill="var(--surface-bg)" />
 
         <!-- redacted chip -->
@@ -1219,7 +906,6 @@
           </g>
         </g>
         <g transform="translate(459 186)">
-          <circle class="chkring" r="18" fill="none" stroke="#34a370" stroke-width="3" />
           <g class="chk">
             <circle r="18" fill="#34a370" />
             <path d="M-7 0.5 L-2 6 L8 -5.5" fill="none" stroke="var(--card-bg)" stroke-width="3.6"
@@ -1229,13 +915,13 @@
       </g>
 
       <!-- ===== Redact button + cursor ===== -->
+      <text class="ui lbl" x="578" y="372" font-size="24" font-weight="500" text-anchor="end" fill="#76767b">API key detected</text>
       <g class="btn">
         <rect x="600" y="330" width="236" height="64" rx="32" fill="var(--text-color)" />
         <rect x="648" y="349" width="30" height="12" rx="6" fill="var(--card-bg)" />
         <rect x="648" y="367" width="20" height="5" rx="2.5" fill="var(--card-bg)" opacity=".5" />
         <text class="ui" x="692" y="372" font-size="28" font-weight="600" fill="var(--card-bg)">Redact</text>
       </g>
-      <circle class="ripple" cx="806" cy="378" r="34" fill="none" stroke="var(--text-color)" stroke-width="3" />
 
       <!-- ===== anxious beaver ===== -->
       <g transform="translate(-165 140)">
@@ -1281,35 +967,7 @@
               x="235" y="300" width="768" height="771" />
             <path class="eyeH " d="M602 580 C605 540 650 536 672 566" />
             <path class="eyeH" d="M815 524 C820 490 860 486 876 520" />
-            <g class="dash0 dL fb ">
-              <g class="twk drop-art">
-                <image
-                  href="data:image/png;base64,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"
-                  x="360" y="464" width="66" height="73" />
-              </g>
-            </g>
-            <g class="dash1 dL fb ">
-              <g class="twk tw1 drop-art">
-                <image
-                  href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAE0AAAAqCAQAAABc8R7ZAAAFUklEQVR42tXYS4wcVxXG8d+tqu6ZiWfswfHEHk/iV+zxGMePjI1xgDix4iAesRAPiVUkFJbsYIVYIsSCVcSOLVvYskGxkBXk2AYkkKNExMJyIDFGkW2c8Ty6u+qy6Op2z3u6GQ/htlpqVXXd+69zznfOuZdP7AjLXE867kRR/CSgBWEJlKS8Gv93aKFcfMh2gxKFOXfcbgMSy+8GozXBnnbS5xyzQ0XDv1131Xuuu2mmbcFiowAfYj7uuy6Wruv8NFzxM98wodq2YCIsG6vrihWwyy9E0Yxp02bKz7RpcyXiFT9x3q4FgI/UoYnCmJ961axcZcGCUS5Hqg/T3nTZJdfc0uiQzjq7OLTBhvzQD+SCirikcluAmQo+dtFVf/Bnt9U7RBLXGy16xeueMqdvRQcFUUMhqsow5aLLLvmrf8hXSD49jBSpwhaveUlNdQ2hncqkCjV1VRPO+qbjRm1R80AhIkjWAy0RTXjNHrlshQox33qJTKYwp6HqgHO+7pgnVUX3S7v9V4CpIApe9G0DZbyELuSTqkgUGuoqxr3kaz7jCRUzHiCWeKEXtESU+ZKvdjFNWGTBtHRxod/TXnbeuJ1q5syU9us6BzatVvWCF+VSYQ1oYZmrqUyiUNcw6IgvO+ugAcHHpYa7cnDLoc85u2arhVVmrAhydbntJn3LSTttNmNWQ1x70KSCIDfuBX3iGh4LK94JpfsyKeoaCrud8YpPexKzHqxVIC2FbnbGqHrp0l7QQse3VWGagDVz+hxyzvPGDcncV1sdsIU247Dj6rKem8/l7iRlFpxTt80JX3HaqKpZM/KVgigtH58y4Au2qEtLyfditcUjtsO/Imio4ylnnHPIdlHdtNiO+SXR+KdRk6JilV4idA02337RnJrNjviiUyZskptSb7MsQItSUz5wyH65WHZia4dYqyVjqeBUzazCdqec86xN6u6qz4+8tOPXLTcdtEtairw1XbLAwWHNaHGZ/wUVVVGuLnXAWZOiD0xJHj6TzsvpN7ztCdsNyBTz+ofQMW23mW5xy9pycEWCmtRezxv2rrvS1qppxxsGwd9dct9j+lX0SSSiQrEob62OFteImqigruq0EW+537JcumCyzF2/9yd/c8s9U8j0lWk5tqthrzZbbLmHgIWGox7zRmmIJabN0MCQETsccsxB2+w0rE+BQugoNnFFtNjVnVyh7nt+KVEsFzmZIC+bwkEjxpxw0j5jdqhI5G2k0KUQVrobFYKrzrsniumSjxRyiUQqU3PH+y674IK/+NA9qYr+sp2KiyC7ibewQPlBNOCad6TLobXeoSmAVCIx6yNvu+C33nTdHTMqslIqTTWHjt1/d5EXOvJo5n0XpIrVamZrixwk5Y7pttsu6rfbYaedMmbEYFl7c0V7sdgDZlOYoxJBEnrQViooNBDstM8zPuuwbUYMlE4ullHi6qPAr3xHLva28w7N9yr3pVSN2WfSpGds9SlVqQJ5+d/YmeVXkUXD634kUc96QoslUqsVbbjhhjf02+eQ444aN2y43NNGuaJEDEueSz2cNzXrjxr6erXaUvuCZlpuIm+1xwHPOmLckC36UZRdTaeeH8ZjQKFQ8Tuv+hDF+h6lpKVlWu3BVvvtdcIpu20yrNK2eSgL4/w0k3rP9/2mmTkfxSlPaBfAvGyDRu2x33OOG9NvS7uXLtq1OyB3zY/9ulkLPNLzsVA217F9GrLNXnt93lE7bDKoTwWFhmk3XfFz70jLKrQRR3cdiOWiMo8bNWHcDtGs2971ln8hbQtsQ9AWIurIfTqEkHYof4PRFh79Jx14rbj8/xj/ATurxSsomI/dAAAAAElFTkSuQmCC"
-                  x="330" y="549" width="77" height="42" />
-              </g>
-            </g>
-            <g class="dash2 dR fb drop-art">
-              <g class="twk tw2 drop-art">
-                <image
-                  href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAD4AAABGCAQAAAA+ue9jAAAFK0lEQVR42sXZXagcZxkH8N/M7DmWfNA0ajTSpBajoEKJNFW0+EGt1fZGvRBbRFEEqVLEghSxCr0RIl4UKhQqiCImN5bSUrxpVYrUgtBaA0pFLW0qaaQ1JjbnnN2deWdeL2bOnj3J2ZPZnV2dl2WXgZ3/+3z9n//zDv/HK1nw0xPE5vM/Ak+kElUDur6FavHgiUylwpI9llXOW9l0f0HgtY2VK3zazd5qvyWcddIvPehlPVG1dQjmYTO73OlpK0pxbPX93V12SPUWl7zX+I2hSqloVlAolKJVDznQbHEBDv+IPykNFXKlICib7/pO6XFXSqWLgH5OaSAXFMJFK5cLjkll88u1RIpr/VEwkG8JvA5fOutT83N9/aBDHlNa2wZ43fmVRy3Py/GpxJWONw7fHjzIVV52BKnOO0hFe33LZxVSmVQytrbyU2WPD80DPBVd5ku+LEik4gUEstUGomWH1v/eJdpR4hZ3yUS9CWAX10Vqb80KaSdKid7rqNcrZRNJc/OGIir9+lc38Lc56pChpYkx3thAMvpV+Vc3t6eiy33dh61ZmvKfa57tSivLbtc3aGizzQpKheiUd8xOM6kEH3daMGgNvc7xwSOzE2y95/d4RtRXTQFeKlT+7Sa62P1mx0V9edO32kIHuftls9qdSe3wXYXhFNGunV6IfmvfrPoplUrd5j+CoWIKu4NC6c8Oz1phdbSv94KoP5IKZYstBIXKS26cvbhTiQN+JW5qnZcGD3LBabd2gU5d4b4LoMOYB7bL8TPukDWyYyZa6fmKgb7hRV16+9oOXvM9r5s92gmu9w+VweiRbewOgr4H7OlS21zld6K1LdTJdg4vFB52sAt0ao/7x6JdjkTxZOCq0etPejezjgqJVDoW7bJ1decqJ7x/1A1mlMU3eqWJdntSyUV/cUMXtZTi7X4/Fu22fFZ50S2tpNU2TL7XA6L+VGRaqLzqC7M7fL22b9c3lLe2ulQonXN3I646DEEfaJh8msZZGPiRnV2m/1RivwdH0W6b4YXCQ/Z3SbRapX1D3kydoaXVudIT3tkNOsFHnVI1zTO0dHj0B9fNzmfrLr/KY6O+HVpX9l+bnt0h2qkl31Q2Kq0NfD1/nnJbN2jNKcNJZWu767H/jK/qdTv0yHDQo2PEElrkeHDePS7rNnqmUjt8Zyp1WggG7rO749Qrxce8KBq0zvGg9HNv6JbjZBJv8YspoaOHHZi9Z28QS+ZrDZe3iXUhFz3uXd2hM1zr2QtU+fZWV55wTVeH16m22/dVrWaw0PDZUw434dI11W7ykrLRp5d2eOUpR+YBnUnsd0y02mrOHohOeB96XaHrRvI55xSGLWI9FP3NJ+YBXafLPsdEay3G/YHKKbc2Mss8wG/wvKqF3UOVs+6QybrnOJlKzxEHFZe0JOhZca8fqyTK7uBEO12tp7pEBIPM0A/dqy8Vup8Z1y102S7EiXozNtCln/qB83pdrR4/BEyabcSJx5hBhuPucc5Sd6uNMXJUTISNTawrx3zbK3qKeR3V11ff2TGXJ5uAKWQKP3G303rzsXpcLia+6Jx8NAxuKJjCqtJrjnrTfEhlqzq/2iOiVbmgUqqUgoG+6LQ7XY6lRbx7rW2/2XOi81b09a1ZtaYQnfB5y0x5ujwl/LJPelLY9BryjJ/5oKR7x54kkzdeWnCdzzhsn93WPO8FT/u1fyKbR11PBl9/cbHLAW+0U99Jr1ppDvajhV8XH9Il3eaP9pZvvP2JI5ZfqM3JNvcW7ur/At79BB/PfIwrAAAAAElFTkSuQmCC"
-                  x="960" y="433" width="62" height="70" />
-              </g>
-            </g>
-            <g class="dash3 dR fb drop-art">
-              <g class="twk tw3">
-                <image
-                  href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFEAAAAwCAQAAADDLl5CAAAFYklEQVR42u3ZTYxVZx3H8c9zzpkZZhCTYlhIX0yRpokhqDVVam2hFlKrJZFql9RoutDEja7Una5cGGvcmKgrF02MKxcmGl+Q0EJbCgwNTh2EkTooRlphWjoz995zzuPiPvfOC8z7ZejC5yxmcjN5zvf+f//34V1/wi18cyYXBERRrRLfLYhBJkNr3ud9glJ9qxGDXKYJttjmfQbRdNl5l5EL860Z1tl2tQq32WGXXe6xyQBarhh3wnG/QbGQ5DcXr9CfzPEhT/uVEZPivKcy5lk7kK2nukGuT5F8ba/vesHlFB5NTQ3N9LOhFFVesHs91S30p9/u9oyfOKspihoaWkrVrKfU0jAtetWu9XDCoE8fGPSY7/mdCVHUMn0DvJmnZVr0e3fcXMRMvxzc6Suecz75WkNDU6lUqhaELE2KvqFIObPnJ++Gxcd80x9cFUVl13ZlF3Hhp6Hy4s2xY57CIvisHzipJaqT7VpLgs22Y9M7npK17Vj0LOcFJbZ43Kc85i5UGqnIrfS2aMjH/VqzN4jt71piqwM+Y7dNaImyFDCrO7fL27jFGqUNKjW2O2C3ffpT7Q0pYFZ3IjakBmMNVsxkSnC/fR71aUQNWY9qQ90RvViD59X6PGS/3T6KSilT9AQvYKJTp4tViVviPR70BXvcg1IlX5PnzQ2WIBpTrkboHBU22+NJD9iGplrRI7yOxMFVx5Qy9fIRgyzhbbXHEx52OxqiYhVpZXGJKwMOO7USoYNMVOGDHrHfA7ZgStDXibqenahWmPAzE0L75mIZeO029F6PetL93qsyhf5ugQo9BKzkas86pO7cWyxq8kylwk77fN59hpSmSCU+ij3Fq9UGtPzYj0zNqBOWyHqDPuFhn3OfQkspzAmM0IPo7ViPXO7ffuqHMyIv9JIgV2LIJ+33uO2ChlI+J+uFNVstpFGqVshxzQk/90ut2YDXv6jte9GQRzxhr+1oqFIXM1fYsEbEqJale1834o9+awS5auEJMAhq7PKUL7oL0+pkvdiT8TagFtVdl/mnvxh2yKi/IxfnT9LhOsDbPO3LPpzSSi5fIKmEVablKKRM+oYxRx1xykUtZHLl9W8L8wDv9B0HbdRIHhJ7tGiJXbgMk0aN+JPTRkylIbYd0Yu+Koi2+r6DWlpyfYum5LDCZNLpySdd9LIznjfqjTSGtf8iLjxGzgBu9HUHTQnd+WMteO1ojWq5AZTOGvWS44b9J1X8TNRaqjoVs1qEfZ7RIrnx6iUOXbtkqcW95Ixhh73mgjplXaksLGMY71z6fl+yxTsGE96Nq29YFlwt14/aJWOOGHbaBdOzhC1Xsi/oXL7Tg5pd5E5qjSsAjMouXPSmEa855IzRNCoUqG8Us0sjBtEGH7HZtA3zcEK3EixV/mt5wrtk3HHHveJfriTLSdZd1daljTjoA4sMRGHJZNJuy64ZddKfjThrMq2aVmW5GwmdKZK0yy3/nWTSn+AueMVpzxv1dro5iGuDm0GMKF3reuBisgYxJZMZy53zV0eddNq1LlzVuzVmR+hJY5oy9Ty5O8ihm4Rn4N4ybsTLDhvzZnf0iiuJ1uVbMWh5yXn3mp7XMnSknw836m+OOWk0wRXC4jVibeMMudpG3/JtpSiXd3NjnRZv0jLzqnNOGXbE696aVSPWYTsdsM1zGqKmhinTprrr3Si64phf+Kqd3b670N/T6W+JdNL2tbt9zQF3zMqOcNG4M0446h8mUld+02RdvNMh6rPXQ3bYZECl4b/GvehV51I9bftcZR1PmLdtaL98syH9KtPeTik4pMC6Jf8RuX60mluostTsxvWHW2wCzOZs+mr/P4uf/wFu2mu47Dq1+AAAAABJRU5ErkJggg=="
-                  x="992" y="500" width="81" height="48" />
-              </g>
-            </g>
-          </g>
+</g>
         </g>
       </g>
 
